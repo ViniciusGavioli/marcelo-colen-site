@@ -151,6 +151,24 @@ export const ARTIGOS_SOLTOS: (Artigo & { publicadoEm: string })[] = [
             og: "og-banca-de-heteroidentificacao-foto.jpg",
         },
     },
+    {
+        slug: "pessoas-pardas-e-cotas-raciais",
+        titulo: "Pessoas pardas têm direito às cotas raciais? Entenda os critérios",
+        tituloSeo: "Pessoas pardas têm direito às cotas raciais?",
+        descricao:
+            "Pessoas pardas podem concorrer às cotas raciais? Entenda autodeclaração, heteroidentificação e diferenças entre concursos e universidades.",
+        area: "Cotas raciais",
+        resumo: "Autodeclaração, fenótipo e família, pele mais clara, renda, aprovação anterior e o que fazer se a autodeclaração não for confirmada.",
+        publicadoEm: "2026-12-02",
+        leitura: "3 a 4",
+        fontes: [
+            FONTES.lei15142,
+            {
+                rotulo: "IFCE, Heteroidentificação: perguntas e respostas",
+                href: "https://portal.ifce.edu.br/institucional/ensino/heteroidentificacao/perguntas-e-respostas/",
+            },
+        ],
+    },
 ];
 
 export function buscarArtigoSolto(slug: string) {
