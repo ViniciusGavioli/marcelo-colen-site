@@ -168,6 +168,14 @@ export const ARTIGOS_SOLTOS: (Artigo & { publicadoEm: string })[] = [
                 href: "https://portal.ifce.edu.br/institucional/ensino/heteroidentificacao/perguntas-e-respostas/",
             },
         ],
+        imagem: {
+            src: "/images/artigos/pessoas-pardas-e-cotas-raciais-foto.webp",
+            largura: 1536,
+            altura: 864,
+            alt: "Mulher de cabelo cacheado e blazer preto, sentada à mesa, folheia e assina um maço de documentos",
+            legenda: "Foto ilustrativa: Mikhail Nilov / Pexels.",
+            og: "og-pessoas-pardas-e-cotas-raciais-foto.jpg",
+        },
     },
 ];
 
