@@ -102,7 +102,7 @@ export default async function ArtigoSoltoPage({ params }: { params: Promise<{ sl
                         </div>
 
                         <Fechamento />
-                        {artigo.fontes && <Fontes fontes={artigo.fontes} />}
+                        {artigo.fontes && <Fontes fontes={artigo.fontes} aviso={artigo.aviso} />}
                         <SobreOAutor comLinks={false} />
                     </div>
                 </Container>

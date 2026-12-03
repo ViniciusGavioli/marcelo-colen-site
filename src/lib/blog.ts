@@ -25,6 +25,8 @@ export type Artigo = {
     /** minutos de leitura; texto quando o autor deu uma faixa ("3 a 4") */
     leitura?: number | string;
     fontes?: Fonte[];
+    /** aviso final do autor, no lugar do aviso padrão abaixo das fontes */
+    aviso?: string;
     /** imagem de abertura; `og` é a versão 1200x630 em public/ */
     imagem?: { src: string; largura: number; altura: number; alt: string; legenda?: string; og: string };
 };
@@ -176,6 +178,27 @@ export const ARTIGOS_SOLTOS: (Artigo & { publicadoEm: string })[] = [
             legenda: "Foto ilustrativa: Mikhail Nilov / Pexels.",
             og: "og-pessoas-pardas-e-cotas-raciais-foto.jpg",
         },
+    },
+    {
+        slug: "banca-heteroidentificacao-concursos-federais",
+        titulo: "Como funciona a banca de heteroidentificação nos concursos federais?",
+        tituloSeo: "Banca de heteroidentificação em concurso federal: como funciona",
+        descricao:
+            "Veja quem passa pela banca federal, o que o fenótipo significa, como acessar a gravação e quando a autodeclaração prevalece no recurso.",
+        area: "Heteroidentificação",
+        resumo: "Quem comparece, o critério do fenótipo, composição e gravação da banca, a regra da unanimidade no recurso e o que conferir.",
+        publicadoEm: "2026-12-04",
+        leitura: "4 a 5",
+        fontes: [
+            { rotulo: "Lei n. 15.142/2025", href: FONTES.lei15142.href },
+            { rotulo: "Decreto n. 12.536/2025", href: FONTES.decreto12536.href },
+            {
+                rotulo: "Instrução Normativa Conjunta MGI/MIR/MPI n. 261/2025",
+                href: "https://www.gov.br/gestao/pt-br/concursonacional/cpnu-2/legislacao/documentos/instrucao-normativa-conjunta-mgimirmpi-no-261-de-27-de-junho-de-2025.pdf",
+            },
+            { rotulo: "STF, ADC 41", href: "https://portal.stf.jus.br/processos/detalhe.asp?incidente=4917166" },
+        ],
+        aviso: "Conteúdo informativo. A aplicação das regras depende do edital e do caso concreto.",
     },
 ];
 

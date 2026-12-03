@@ -73,7 +73,7 @@ export function Fechamento() {
     );
 }
 
-export function Fontes({ fontes }: { fontes: NonNullable<Artigo["fontes"]> }) {
+export function Fontes({ fontes, aviso }: { fontes: NonNullable<Artigo["fontes"]>; aviso?: string }) {
     return (
         <div className="mt-12">
             <h2 className="uppercase" style={{ ...ESTILO_ROTULO, color: C.gold }}>
@@ -93,7 +93,7 @@ export function Fontes({ fontes }: { fontes: NonNullable<Artigo["fontes"]> }) {
                 ))}
             </ul>
             <p className="mt-6 text-xs leading-relaxed" style={{ color: C.gray3 }}>
-                Conteúdo informativo, sem caráter de consulta. A medida cabível depende do edital e dos documentos de cada caso.
+                {aviso ?? "Conteúdo informativo, sem caráter de consulta. A medida cabível depende do edital e dos documentos de cada caso."}
             </p>
         </div>
     );
