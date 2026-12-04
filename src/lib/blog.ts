@@ -199,6 +199,15 @@ export const ARTIGOS_SOLTOS: (Artigo & { publicadoEm: string })[] = [
             { rotulo: "STF, ADC 41", href: "https://portal.stf.jus.br/processos/detalhe.asp?incidente=4917166" },
         ],
         aviso: "Conteúdo informativo. A aplicação das regras depende do edital e do caso concreto.",
+        // https://www.pexels.com/pt-br/foto/pessoas-mulher-mesa-balcao-5439371/ (licença Pexels, crédito na legenda)
+        imagem: {
+            src: "/images/artigos/banca-heteroidentificacao-concursos-federais-foto.webp",
+            largura: 1536,
+            altura: 864,
+            alt: "Homem negro de terno, sentado à mesa, conversa com dois avaliadores que consultam um tablet numa sala de reunião",
+            legenda: "Foto ilustrativa: Tima Miroshnichenko / Pexels.",
+            og: "og-banca-heteroidentificacao-concursos-federais-foto.jpg",
+        },
     },
 ];
 
